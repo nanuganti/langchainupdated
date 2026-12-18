@@ -1,4 +1,5 @@
 # langchainupdated
+git@github-personal:nanuganti/langchainupdated.git
 
 ## Setup 
 - uv install 
